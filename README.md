@@ -21,12 +21,13 @@ O projeto permite **buscar personagens por nome**, **navegar entre páginas de r
 
 
 ## 🗂️ Estrutura de Pastas
-
-
-
-
-
-
+ **rickandmorty**  
+├── 📁 assets  
+├── 📄 index.html  
+├── 📄 character.html  
+├── 📄 script.js  
+├── 📄 style.css  
+└── 📄 README.md
 
 ## 💡 Conceitos Praticados
 
@@ -41,3 +42,13 @@ O projeto permite **buscar personagens por nome**, **navegar entre páginas de r
 1. Clone este repositório:  
    ```bash
    git clone https://github.com/ClaricePresley/rickandmorty.git
+
+ ## About me
+Entre em contato comigo no LinkedIn para explorar minha trajetória profissional e colaborar em projetos incríveis.
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://www.linkedin.com/in/clarice-presley/"><img src="https://media.licdn.com/dms/image/v2/D4D03AQFobr0-6IakWg/profile-displayphoto-shrink_200_200/B4DZYW0GhkG8Ag-/0/1744139482974?e=1761782400&v=beta&t=F9KRLu_D5xMTauGQMqDnrMavXdAfLaHwshhR0ffYIto" width="100px;" alt="Kent C. Dodds"/><br /><sub><b>Clarice Presley</b></sub></a><br />
+    </tr>
+  </tbody>
+</table>
