@@ -1,0 +1,46 @@
+<!DOCTYPE html> <!--DETALHES DE UM PERSONAGEM-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Rick and Morty" class="logo" />
+  </header>
+
+  <main id="character-details" class="details"></main>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id');
+    async function fetchCharacter() {
+      const res = await fetch(`https://rickandmortyapi.com/api/character/${id}`);
+      const data = await res.json();
+
+      const container = document.getElementById('character-details');
+      container.innerHTML = `
+        <a href="index.html" class="back-btn">← Go Back</a>
+
+         <!-- MOSTRA A FOTO E NOME DOS PERSONAGENS  -->
+        <div class="profile">
+          <img src="${data.image}" alt="${data.name}">
+          <h1>${data.name}</h1>
+        </div>
+        
+        <!-- MOSTRA AS INFORMAÇÕES DETALHADAS -->
+        <div class="info-section">
+          <h2>Informations</h2>
+          <p><strong>Gender:</strong> ${data.gender}</p>
+          <p><strong>Status:</strong> ${data.status}</p>
+          <p><strong>Species:</strong> ${data.species}</p>
+          <p><strong>Type:</strong> ${data.type || "—"}</p>
+          <p><strong>Location:</strong> ${data.location.name}</p>
+        </div>
+      `;
+    }
+    fetchCharacter();
+  </script>
+</body>
+</html>
